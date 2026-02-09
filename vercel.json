@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "next.config.ts", "use": "@vercel/next" }
+  ],
+  "env": {
+    "NEXT_PUBLIC_CHATKIT_WORKFLOW_ID": "@next_public_chatkit_workflow_id",
+    "OPENAI_API_KEY": "@openai_api_key",
+    "CHATKIT_API_BASE": "@chatkit_api_base"
+  }
+}
